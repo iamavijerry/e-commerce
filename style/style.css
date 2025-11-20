@@ -60,10 +60,8 @@ body::after {
 
 .product-grid {
   display: grid;
-  /* grid-template-columns: ; */
   grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  /* gap: 5px; */
-  margin: 61px 5px 10px;
+  margin: 60px 0px 0px;
 }
 
 .product-container {
@@ -72,8 +70,6 @@ body::after {
   flex-direction: column;
   padding: 40px 25px 25px 25px;
   position: relative;
-  /* box-shadow: 20px 20px 50px rgba(0, 0, 0, 0.5); */
-  /* border-radius: 5px; */
   background: rgba(255, 255, 255, 0.1);
   border-top: 1px solid rgba(255, 255, 255, 0.5);
   border-left: 1px solid rgba(255, 255, 255, 0.5);
@@ -85,9 +81,6 @@ body::after {
   display: flex;
   align-items: center;
   justify-content: center;
-
-  /* max-width: 100%;
-  max-height: 100%; */
 }
 
 .product-image img {
